@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 #
-# install_codecs.sh
-# Fully Written By LLM
-# Install common multimedia codecs and FFmpeg support for:
+# Name: install_codecs.sh
+# Sudo: true
+# Tags: codec, multimedia, ffmpeg, distro
+# Description: Install common multimedia codecs and FFmpeg support for:
 #   - Ubuntu / Debian / Linux Mint
 #   - Fedora / RHEL
 #   - Arch Linux / Manjaro
