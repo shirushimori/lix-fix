@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 #
 # Name: install_codecs.sh
+# Version: 1.0.0
+# Author: shirushimori
 # Sudo: true
 # Tags: codec, multimedia, ffmpeg, distro
 # Description: Install common multimedia codecs and FFmpeg support for:
