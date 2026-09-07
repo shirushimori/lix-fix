@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/com/example/lixvix/icons">
+    <file alias="scalable/apps/com.example.lixvix.svg">scalable/apps/com.example.lixvix.svg</file>
+  </gresource>
+</gresources>
